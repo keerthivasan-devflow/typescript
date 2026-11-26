@@ -1,0 +1,13 @@
+interface Todo {
+  title: string;
+  description: string;
+  completed: boolean;
+  createdAt: number;
+}
+
+type TodoPreview = Partial<Todo>;
+
+let todo: TodoPreview = {
+  title: "The Jungle Book",
+  description: "It describes nature of wild-life animals",
+};

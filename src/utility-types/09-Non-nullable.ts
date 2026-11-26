@@ -1,0 +1,6 @@
+// NonNullable<Type>
+// Constructs a type by excluding null and undefined from Type.
+
+type T0 = NonNullable<string | number | undefined>;
+
+type T1 = NonNullable<string[] | null | undefined>;

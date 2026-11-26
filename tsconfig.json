@@ -1,0 +1,65 @@
+{
+  // Visit https://aka.ms/tsconfig to read more about this file
+  "compilerOptions": {
+    // File Layout
+
+    // "rootDir": "./src",
+    "outDir": "./dist", // Keerthivasan - uncommented out this line of code
+
+    // Javascript - Keerthivasan added below code
+    // "allowJS": true,
+    // "checkJS": true,
+
+    // Environment Settings
+    // See also https://aka.ms/tsconfig/module
+    "module": "esnext", // "Keerthivasan changes its value from 'nodenext' to 'esnext'"
+    "target": "esnext", // Keerthivasan - it tells us the supported javascript version.
+    "experimentalDecorators": true, // Keerthivasan - Added this line of code for decorators.
+    "emitDecoratorMetadata": true, // Keerthivasan - Added this line of code for decorators.
+
+    // Source - https://stackoverflow.com/a/79107940
+    // Posted by Mehedi, modified by community. See post 'Timeline' for change history
+    // Retrieved 2026-09-07, License - CC BY-SA 4.0
+
+    "types": [],
+    // For nodejs:
+    "lib": ["esnext", "dom", "DOM.Iterable", "ScriptHost"],
+    // "types": ["node"],
+    // and npm install -D @types/node
+
+    // Other Outputs - "Keerthivasan changed "sourceMap, declaration, declarationMap value 'true' to 'false'"
+    "sourceMap": false,
+    "declaration": false,
+    "declarationMap": false,
+
+    // Keerthivasan - I have added the "Prevents Emit"
+    // Prevents Emit
+    // "noEmit": true,
+    // "noEmitOnError": true,
+    // "removeComments": true,
+
+    // Stricter Typechecking Options
+    "noUncheckedIndexedAccess": true,
+    "exactOptionalPropertyTypes": true,
+
+    // Style Options
+    // "noImplicitReturns": true,
+    // "noImplicitOverride": true,
+    // "noUnusedLocals": true,
+    // "noUnusedParameters": true,
+    // "noFallthroughCasesInSwitch": true,
+    // "noPropertyAccessFromIndexSignature": true,
+
+    // Recommended Options
+    "strict": true,
+    "jsx": "react-jsx",
+    "verbatimModuleSyntax": true,
+    "isolatedModules": true,
+    "noUncheckedSideEffectImports": true,
+    "moduleDetection": "force",
+    "skipLibCheck": true
+  },
+  // Keerthivasan - I have added the below exclude and include options
+  "exclude": ["src"],
+  "include": ["app.ts"]
+}
