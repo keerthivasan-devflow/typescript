@@ -29,22 +29,23 @@
 9. Type Alias
 10. Datatypes - Number | String | Boolean
 11. Arrays
-    - Array with a single datatype - Number | String | Boolean (optional)
+    - Array with a single datatype
     - Union array
-    - Define an array of objects - inline object | type alias | interface
-    - Readonly array
+    - Define an array of objects
+    - `readonly` array
 12. Tuples
     - Features of tuples
     - Define a tuple
-    - Readonly tuple
+    - `readonly` tuple
     - Optional elements
     - Rest elements
 13. Objects
-    - Define type of an object - inline object | type alias | interface
+    - Define type of an object using inline object or type alias or interface
     - Excess property check
     - Excess property check disappears
+    - Arbitrary object properties
     - How to handle to bypass excess property check
-    - Readonly property of an object
+    - `readonly` property of an object
 14. Enums
 15. Special Types - `any | unknown | never`
 16. Union Type
@@ -133,3 +134,13 @@
 
 1. Why do we need to install typescript?
 2. When I hover-over `let score = 10`, the tooltip shows `let score: number`. But when I hover-over `const PI = 2.14`, it shows`PI: 2.14`. Why does the hover display differ between let and const declarations?
+
+## Uncaught SyntaxError: Unexpected token 'export'
+
+1. Include "type=module" in the script tag like below example
+
+```html
+<script type="module" src="dist/app.js"></script>
+```
+
+2. Update tsconfig.json where `"module": "none"` - This prevents typescript from inserting `export {}` in your compiled app.js file.

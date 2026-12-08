@@ -1,11 +1,12 @@
 // Example 1: An index signature - It allows to add any other additional properties in the object.
-type User = {
+// Properties that are not explicitly listed in the type definition, but are still allowed because of an index signature.
+type UserType = {
   name: string;
   age: number;
   [key: string]: any;
 };
 
-const rootUser: User = {
+const admin: UserType = {
   name: "Alice",
   age: 30,
   email: "alice@example.com",
@@ -13,12 +14,12 @@ const rootUser: User = {
 };
 
 // Example 2: Type assertions
-const agentUser: User = {
+const developer: UserType = {
   name: "Alice",
   age: 30,
   email: "alice@example.com",
   hasPrivilege: false,
-} as User;
+} as UserType;
 
 // Example 3: Assignment via intermediate variable (or) Structural compatibility escape hatch
 type User1 = {
@@ -26,10 +27,10 @@ type User1 = {
   age: number;
 };
 
-const user2 = {
+const user1 = {
   name: "Alice",
   age: 30,
   email: "alice@example.com",
 };
 
-const user3: User1 = user2;
+const user2: User1 = user1;

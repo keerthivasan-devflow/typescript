@@ -36,8 +36,8 @@ TypeScript is called a superset of JavaScript — it enforces type safety during
 
 - Function parameters - By default function parameters will be `any` type.
 - Generics
-- Union or Intersection Types - Literal types
-- When typescript fallbacks to a broad `union or any` type
+- Union or Intersection Types or Literal types
+- When typescript fallbacks to a broad `union or any` type.
 
 ## Ad-hoc Inference Rules
 
@@ -66,8 +66,8 @@ When TypeScript cannot find a single "best common type" among multiple values, i
 
 ## Implicit any type vs Explicit any type
 
-Implicit any type inference - "noImplicitAny": true - the compiler warns: variable "x" implicitly has an "any" - not safe
-Explicity any type annotation - You're deliberately telling the compiler: "I know this can be anything, and I don’t want type checking"
+1. Implicit any type inference - "noImplicitAny": true - the compiler warns: variable "x" implicitly has an "any" - not safe
+2. Explicity any type annotation - You're deliberately telling the compiler: "I know this can be anything, and I don’t want type checking"
 
 ## Static-type Checking
 

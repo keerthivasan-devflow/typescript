@@ -1,11 +1,16 @@
+// To accept multiple possible types, making code flexible while still enforcing type safety.
+
+// - Unlike any, unions restrict values to specific allowed types.
+// - API responses - Handle different response formats (e.g., success vs error).
+
 // Example 1: Mixed-Array Literals
 let mixed = ["apples", 174640, true];
 
 // Example 2: Coditional Expression or Function Declaration
 let evaluate = Math.random() > 0.5 ? "yes" : 0;
 
-function check(value) {
-  if (typeof value === "number") return value;
+function check(val) {
+  if (typeof val === "number") return val;
   return "The given input is not a number";
 }
 
