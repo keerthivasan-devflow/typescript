@@ -31,7 +31,11 @@ function multiply(a: number, b: number): number {
   return a * b;
 }
 
-let calculate: (x: number, y: number) => number;
+// Important Note: TypeScript uses arrow syntax (=>) to describe function return types, whereas
+// function declarations use a colon (:) to specify their return type.
+
+type FunctionType = (x: number, y: number) => number;
+let calculate: FunctionType;
 calculate = multiply;
 console.log(calculate(9, 9));
 // calculate = addition;

@@ -1,11 +1,10 @@
-- Refer - Procademy Youtube Channel
-
 ## Typescript Installation Setup
 
+- Refer - Procademy Youtube Channel
 - Package Installation - `npm install -g typescript`
 - Execute your typescript file - `tsc filename`
 
-## Typescript - Table Of Contents
+## Typescript - Table of Contents
 
 ## Fundamental concepts
 
@@ -27,7 +26,7 @@
    - Why TypeScript doesn’t infer `undefined`
 8. Static Type Checking
 9. Type Alias
-10. Datatypes - Number | String | Boolean
+10. Datatypes - Number vs String vs Boolean
 11. Arrays
     - Array with a single datatype
     - Union array
@@ -47,7 +46,7 @@
     - How to handle to bypass excess property check
     - `readonly` property of an object
 14. Enums
-15. Special Types - `any | unknown | never`
+15. Special Types — `any vs unknown vs never`
 16. Union Type
 17. Intersection Type w/ Primitive vs Non-primitive Datatypes
 18. Literal or String Literal or Template Literal Types
@@ -58,7 +57,6 @@
     - Generic HTML Elements vs Specific-HTMLElements
 21. Type Gaurd (Safer Alternative to Type Assertion)
 22. Index Properties
-23. Function Overloading
 
 ## Interfaces
 
@@ -71,13 +69,17 @@
 
 ## Functions
 
-1. Function Return Type
-2. Special Return Type - void | undefined
-3. Function as Type
-4. Specific Function as Type
-5. Callback Function
-   - Callback function parameters and return type with type annotation
-   - Callback function itself passed as a parameter with type annotation
+1. Function Type
+2. Specific Function Type
+3. Function Parameters
+   - Explicit Type Annotations for Parameters and Return Type
+   - Automatic Type Inference for Parameters and Return Type
+   - Callback Functions as Parameters with Type Annotations
+4. Function Return Types
+   - Automatic Return Type Inference Based on the Return Statement
+   - Special Return Types – `void` and `undefined`
+5. Callback Functions – Type Annotations for Callback Function Parameters and Return Types
+6. Function Overloading
 
 ## Object-Oriented Programming Concepts
 

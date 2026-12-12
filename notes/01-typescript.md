@@ -1,11 +1,10 @@
 ## Why do we need to install typescript but not javascript?
 
-Typescript code needs to be compiled into javascript code in order to execute that code in javascript runtime like browser or nodejs.
-while installing the typescript, its compiler also gets installed automatically.
+Typescript code needs to be compiled into javascript code in order to execute that code in javascript runtime like browser or nodejs Therefore while installing the typescript, its compiler also gets installed automatically.
 
-## Typescript - Strongly-typed Programming Language
+## Typescript — Strongly-typed Programming Language
 
-TypeScript is called a superset of JavaScript — it enforces type safety during development but doesn’t change runtime behavior. This means that error prevents you from running unsafe code, but after compilation, the type annotations vanished.
+TypeScript is called a superset of JavaScript — it enforces type safety during development but doesn't change runtime behavior. This means that error prevents you from running unsafe code, but after compilation, the type annotations vanished.
 
 1. Compile-Time Enforcement
    - Safety during development → Early Check → The compiler checks all expressions against type rules before generating executable code.

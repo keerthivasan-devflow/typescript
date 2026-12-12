@@ -1,43 +1,45 @@
-interface Library {
-  name: string;
-  collections: string[];
+interface LibraryType {
+  libraryName: string;
   location: string;
+  libraryCode: number;
+  isOpened: boolean;
+  booksCollection: string[];
 
-  addBooks(book: string): string[];
-  removeBooks(book: string): string[];
-  listBooks(): string[];
+  addNewBook(bookName: string): string;
+  removeBook(bookName: string): string;
+  listAllBooks(): string[];
 }
 
-let library: Library = {
-  name: "Government Library",
-  collections: ["Javascript", "Python", "Ruby", "Datastructures"],
-  location: "Ashok Nagar, Chennai",
+let library: LibraryType = {
+  libraryName: "Hexaware Library",
+  location: "Chennai",
+  libraryCode: 83729,
+  isOpened: true,
+  booksCollection: [
+    "The Jungle Book",
+    "Harry Potter",
+    "The Flash",
+    "Creative Mind",
+  ],
 
-  addBooks(book: string) {
-    this.collections.push(book);
-    return this.collections;
+  addNewBook(bookName) {
+    this.booksCollection.push(bookName);
+    return `${bookName} is added successfully`;
   },
 
-  removeBooks(book: string) {
-    this.collections = this.collections.filter(
-      (_, i) => i !== this.collections.indexOf(book),
-    );
-
-    return this.collections;
+  removeBook(bookName) {
+    this.booksCollection = this.booksCollection.filter((el) => el !== bookName);
+    return `${bookName} Removed successfully`;
   },
 
-  listBooks() {
-    return this.collections;
+  listAllBooks: function () {
+    return this.booksCollection;
   },
 };
-// Step 1: To list out all the available books from the library.
-console.log(library.listBooks());
 
-// Step 2: To add few books to the library collections and then verify it.
-library.addBooks("Cybersecurity and networks");
-library.addBooks("Computer Graphics");
-console.log(library.collections);
+console.log(library.addNewBook("The Quantum Physics and Theory"));
+console.log(library.listAllBooks());
+console.log(library.removeBook("The Flash"));
+console.log(library.listAllBooks());
 
-// Step 3: To remove any of the books from the library collections and then verify it.
-library.removeBooks("Python");
-console.log(library.collections);
+export {};

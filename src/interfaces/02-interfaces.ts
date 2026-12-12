@@ -5,8 +5,8 @@ interface Roles {
 }
 
 interface Profile extends Roles {
-  firstname: string;
-  lastname: string;
+  fname: string;
+  lname: string;
   readonly company: string;
   mobile?: number;
   email?: string;
@@ -18,12 +18,12 @@ interface Profile extends Roles {
 class Faculty implements Profile {
   company: string = "Google";
   constructor(
-    public firstname: string,
-    public lastname: string,
+    public fname: string,
+    public lname: string,
   ) {}
 
   getFullName(): string {
-    return `${this.firstname} ${this.lastname}`;
+    return `${this.fname} ${this.lname}`;
   }
 
   greet(): void {
@@ -38,12 +38,12 @@ class Faculty implements Profile {
 class Professor implements Profile {
   company: string = "Google";
   constructor(
-    public firstname: string,
-    public lastname: string,
+    public fname: string,
+    public lname: string,
   ) {}
 
   getFullName(): string {
-    return `${this.firstname} ${this.lastname}`;
+    return `${this.fname} ${this.lname}`;
   }
 
   greet(): void {

@@ -1,12 +1,12 @@
 // It basically instructs the compiler to skip type-checking. Think of it as a temporary fallback when
 // you want to bypass type checking. Safer alternatives are unknown (forces type checks before use), union types, or generics.
 
-// By falling back to "any", you lose type safety and essentially revert to plain javaScript. The core advantage
+// By falling back to "any", you lose type safety and essentially revert to plain javascript. The core advantage
 // of typeScript lies in its ability to enforce strict typing or type safety, ensuring safer and more predictable code.
 
 // Gradual migration - Dynamic data - Third‑party libraries - Prototyping
 
-// Note that to disable implicit typing to the "any" type, you change the noImplicitAny option in the tsconfig.json
+// Note that to disable implicit typing to the "any" type, you change the "noImplicitAny" option in the tsconfig.json
 
 let temp: any;
 temp = 10;

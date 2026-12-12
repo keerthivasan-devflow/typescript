@@ -1,3 +1,8 @@
+// Falls back to different datatype
+// 1. No annotation! No default value! = "any"
+// 2. Default value = parameter type will be inferred based on default values but it applies 
+// when the argument is undefined or omitted.
+
 // Example 1: Function with a single parameter
 // Problem 1: Why parameter "a is an optional and number" type?
 

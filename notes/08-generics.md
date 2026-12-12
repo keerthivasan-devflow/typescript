@@ -14,5 +14,3 @@ It is powerful feature which allows us to define limitations on the types of dat
 4. `Set<T>` - A collection of unique values of type T.
 5. `WeakMap<K,V> `- Similar to Map, but keys must be objects and are weakly referenced.
 6. `WeakSet<T>` - Similar to Set, but only stores objects with weak references.
-
-## Core Utility Generic Types
